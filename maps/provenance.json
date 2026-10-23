@@ -1,0 +1,125 @@
+{
+  "upstream": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-linux64.zip",
+  "retrieved": "2026-10-23",
+  "archiveSha256": "6b07a8622e400d01d13e42ee0f9f28ceaded86860601759a0c6c89ed295bcfea",
+  "assetsSource": "f59187789f3d83f0502ac61dbc8bf7105daa4ff0",
+  "license": "CC-BY-SA-4.0",
+  "files": [
+    {
+      "file": "4all.bsp",
+      "sha256": "b272802a0355969590a95f3d7c015e8ea54772b350cbd7a1519e55dfb6b67e8c"
+    },
+    {
+      "file": "4all.nsz",
+      "sha256": "7e5bc68fdbff9929f04805261d34220bd0fe25a0f35a33cd30c64b9ce250d75d"
+    },
+    {
+      "file": "b1oodv3.bsp",
+      "sha256": "c7aa571241e4c2c8b8c1037b88eb90155fd1de6b82dd8eac465cc21f6275487c"
+    },
+    {
+      "file": "b1oodv4.bsp",
+      "sha256": "5e60ab512bf15337e3e5d155cf2267984bc38b78e5f7a0cf20060eb4c46896f8"
+    },
+    {
+      "file": "b1oodv4.nsz",
+      "sha256": "c73157e7d37f162edebf6330a756ebaf49a05cb51ac9cc246196e5e0d71eb88b"
+    },
+    {
+      "file": "boxxer.bsp",
+      "sha256": "6426d854e51f08bde9d322ff5a514c388d5851941bb22b9ba5ab6e61bb26366f"
+    },
+    {
+      "file": "bunker-defense.bsp",
+      "sha256": "af3ce6e2e1c5fa2288641bcf0b9c2faa598a4567309365192f63740768be69fa"
+    },
+    {
+      "file": "bunker-defense.nsz",
+      "sha256": "a168d717d8050386f1ce5a75948dab0392c7f3c4b4830c873e0712c3c903ce76"
+    },
+    {
+      "file": "christmas_special.bsp",
+      "sha256": "b282e28e919a2ab3cbcd701fa536e882293b1a541249e506b64c826868b4035e"
+    },
+    {
+      "file": "christmas_special.nsz",
+      "sha256": "b825d59154b1cb3b00e5c4e679d7640b246e77e2cd4d31b15f0ea39a43647d61"
+    },
+    {
+      "file": "dung3on.bsp",
+      "sha256": "46884518f9e95bdb1d35a2aeb2e5280d4f74eed58f36231e868aed4a3644c38b"
+    },
+    {
+      "file": "dung3on.nsz",
+      "sha256": "323ec88bb6861a2ddb95b9b16ffb88f5b5475095d5b2f02fcbe9e4feb0b239dd"
+    },
+    {
+      "file": "fegefeuer.bsp",
+      "sha256": "331e6936ecfdd7164c2996513d7cc4aa9b1894a6e1e5075ed8f273534ae66a67"
+    },
+    {
+      "file": "fegefeuer.nsz",
+      "sha256": "680b4a76d2451ca3c4f0c9b81767ed58836369fccbbcf0b5aa322be5ed66ca28"
+    },
+    {
+      "file": "hangar.bsp",
+      "sha256": "4a3ef64a545dd2858a25ab332c02a167fed638d9b5644d87b7da37e7f5e9c083"
+    },
+    {
+      "file": "hangar.nsz",
+      "sha256": "7faae1b3ce09d649f7608355445d5a23b6be65cde299a91914614db471f15b90"
+    },
+    {
+      "file": "lexi_house.bsp",
+      "sha256": "e38cb043dc46963eea4c22a295f293039b39f1d07a57bab2a9ecfb91ec53b185"
+    },
+    {
+      "file": "lexi_house.nsz",
+      "sha256": "d1a19b0d17470e64203f42077af42e0d710cd5438ccbc4cbe0ee1c4dde2519fa"
+    },
+    {
+      "file": "lexi_overlook.bsp",
+      "sha256": "336a7dedf759256b57ccac07f77933fa488ef4a4fed0f51ba62f23f0ea9ee82a"
+    },
+    {
+      "file": "lexi_temple.bsp",
+      "sha256": "05c94658478072141fd68d6a69d9f4999192d3198ebd80683f6cb5c0d269485a"
+    },
+    {
+      "file": "loop.bsp",
+      "sha256": "aec401c56d9f8eb47cad1627ec0f44327f888da9ac3539caa64e0e5b28784fdf"
+    },
+    {
+      "file": "ndu.bsp",
+      "sha256": "2eef82c069ff56445ef33d5a385ad28c3125aedb87315fd609b726c930de772a"
+    },
+    {
+      "file": "nzp_warehouse.bsp",
+      "sha256": "932adf90e42084c364bdfb523ebb160a4f525aae42bc1a76f1700ca9f192f930"
+    },
+    {
+      "file": "nzp_warehouse2.bsp",
+      "sha256": "25b7874de38b4e5235180de1c9138aee45a94e0a3ff4cb4dd92ad5c4a14e1b24"
+    },
+    {
+      "file": "nzp_warehouse2.nsz",
+      "sha256": "e51b1a4977fcf507cd46887ac8c93312b5a0bcc54ac3fd7e5aa2398f5678b83e"
+    },
+    {
+      "file": "nzp_xmas2.bsp",
+      "sha256": "3802d74088c837a2cb6bbee2407a1435e2c7dc042e0d566f0fc1cef2f64d8d35"
+    },
+    {
+      "file": "nzp_xmas2.nsz",
+      "sha256": "b381a5d09cc990834da7c2c5c7b6983eedffeb49c3146d7755353fa7f69d6fef"
+    },
+    {
+      "file": "wahnsinn.bsp",
+      "sha256": "3dfdf91844aa947e753e5b3394e23a74534fa5050a7d913ebcfd76f97b1c5a21"
+    },
+    {
+      "file": "weapon_test.bsp",
+      "sha256": "e1705d7f979be3d5b357c3c64fd2f5da0b4910f9f96aa92000204c4c4854f308"
+    }
+  ]
+}
