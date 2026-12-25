@@ -11,7 +11,7 @@ are GPLv2; assets are CC BY-SA 4.0. Their original license files are installed i
 `share/doc/nzportable`. Source revisions and hashes are recorded in package.nix. The engine’s local
 rsqrt helper is renamed for compatibility with glibc 2.42.
 
-The launcher copies game files to `~/.private/state/gay.nzp.nzportable/nzp`.
+The launcher copies game files to `~/.private/State/gay.nzp.nzportable/nzp`.
 Install custom maps in its `maps/` directory. Upgrades refresh unmodified bundled
 files and preserve configuration, local edits, and added files. Old files are
 never pruned. If upgrading from the old symlink-based launcher, copy any personal

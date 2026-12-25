@@ -55,7 +55,7 @@ def populate(source, root):
 
 if __name__ == "__main__":
     source, engine, *args = sys.argv[1:]
-    root = Path.home() / ".private/state/gay.nzp.nzportable"
+    root = Path.home() / ".private/State/gay.nzp.nzportable"
     populate(Path(source), root)
     os.chdir(root)
     os.execv(engine, [engine, "-basedir", str(root), *args])
