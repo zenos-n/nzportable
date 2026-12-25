@@ -66,7 +66,9 @@ in pkgs.stdenvNoCC.mkDerivation {
   dontUnpack = true;
   nativeBuildInputs = [ pkgs.makeWrapper pkgs.copyDesktopItems ];
   desktopItems = [ (pkgs.makeDesktopItem {
-    name = "nzportable"; desktopName = "Nazi Zombies: Portable";
+    name = "nzportable"; desktopName = "NZPortable";
+    genericName = "Nazi Zombies: Portable";
+    keywords = [ "NZP" "NZ:P" "Nazi Zombies" "Portable" ];
     icon = "nzportable"; exec = "nzportable"; categories = [ "Game" "ActionGame" ];
   }) ];
   installPhase = ''
