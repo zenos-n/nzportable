@@ -3,22 +3,22 @@ let
   inherit (pkgs) lib;
   engineSource = pkgs.fetchFromGitHub {
     owner = "nzp-team"; repo = "vril-engine";
-    rev = "ac0a0ac6b081be3b44e669dafe842b21b2a033d1";
-    hash = "sha256-3nabMZ0VtpG3Oz1WQOHVIRYD2pwHjq7R2mIfpunjC3Y=";
+    rev = "a66caa3e533aa7ce4d876bb0d592522cce4e4f15";
+    hash = "sha256-e+R6mX2gG9a1CuLvELcOaNqmqtEyudLJSeJJOFirMxg=";
   };
   gameSource = pkgs.fetchFromGitHub {
     owner = "nzp-team"; repo = "quakec";
-    rev = "06c49a0cac21f2729587893b065c514748a1c8e2";
-    hash = "sha256-k0mC3jCnxgNl//AeqwJ3Y4W8iF5p8Sw5HetN9VIc4fc=";
+    rev = "383b8f75993239396e90d86e400c627bbaf2b249";
+    hash = "sha256-5eo255BL0pXN/F93X2IrIueTh4P2oFm6mgnNNIO9S9A=";
   };
   assetsSource = pkgs.fetchFromGitHub {
     owner = "nzp-team"; repo = "assets";
-    rev = "f59187789f3d83f0502ac61dbc8bf7105daa4ff0";
-    hash = "sha256-IZDSBjuiHK3IwEVOvoABsVP1mQWDJUidmhx/iUYCdWc=";
+    rev = "2a0160faa37b9e5cf538128a7dba8a81621f4ec6";
+    hash = "sha256-J2qN1v4NgNnqFPqEp+b3VO2XnjOyYfB8rcL/1lpe920=";
   };
   gameCode = pkgs.stdenvNoCC.mkDerivation {
     pname = "nzportable-game-code";
-    version = "2026-10-23";
+    version = "2026-12-24";
     src = gameSource;
     nativeBuildInputs = [ (pkgs.python3.withPackages (p: [ p.pandas p.fastcrc p.colorama ])) pkgs.patchelf ];
     dontConfigure = true;
@@ -38,9 +38,9 @@ let
   };
   engine = pkgs.stdenv.mkDerivation {
     pname = "nzportable-engine";
-    version = "2026-10-23";
+    version = "2026-12-24";
     src = engineSource;
-    nativeBuildInputs = [ pkgs.pkg-config ];
+    nativeBuildInputs = [ pkgs.pkg-config pkgs.ffmpeg-headless pkgs.xxd ];
     buildInputs = [ pkgs.SDL2 pkgs.SDL2_mixer pkgs.libGL pkgs.libGLU ];
     env.NIX_CFLAGS_COMPILE = "-I${lib.getDev pkgs.SDL2_mixer}/include/SDL2";
     dontConfigure = true;
@@ -53,50 +53,37 @@ let
     preBuild = ''
       mkdir -p build/sdl
       cat > build/sdl/_build_info.h <<'HEADER'
-      #define GIT_HASH "ac0a0ac6b081be3b44e669dafe842b21b2a033d1"
+      #define GIT_HASH "a66caa3e533aa7ce4d876bb0d592522cce4e4f15"
       #define GIT_BRANCH "pinned"
-      #define BUILD_DATE "2026-10-23T00:00:00Z"
+      #define BUILD_DATE "2026-12-24T00:00:00Z"
       HEADER
     '';
     installPhase = ''install -Dm755 build/sdl/nzportable "$out/bin/nzportable-engine"'';
   };
 in pkgs.stdenvNoCC.mkDerivation {
   pname = "nzportable";
-  version = "2.0.0-unstable-2026-10-23";
+  version = "2.0.0-unstable-2026-12-24";
   dontUnpack = true;
   nativeBuildInputs = [ pkgs.makeWrapper pkgs.copyDesktopItems ];
   desktopItems = [ (pkgs.makeDesktopItem {
     name = "nzportable"; desktopName = "Nazi Zombies: Portable";
-    exec = "nzportable"; categories = [ "Game" "ActionGame" ];
+    icon = "nzportable"; exec = "nzportable"; categories = [ "Game" "ActionGame" ];
   }) ];
   installPhase = ''
     runHook preInstall
+    install -Dm644 ${engineSource}/source/platform/sdl/art/nzportable.png "$out/share/pixmaps/nzportable.png"
     mkdir -p "$out/share/nzportable/nzp" "$out/bin" "$out/share/doc/nzportable"
     cp -r --no-preserve=mode ${assetsSource}/common/. "$out/share/nzportable/nzp/"
     cp -r --no-preserve=mode ${assetsSource}/pc/nzp/. "$out/share/nzportable/nzp/"
     cp ${./maps}/*.bsp ${./maps}/*.nsz "$out/share/nzportable/nzp/maps/"
     cp ${./maps/provenance.json} "$out/share/doc/nzportable/MAPS-PROVENANCE.json"
     cp ${gameCode}/* "$out/share/nzportable/nzp/"
-    echo '2.0.0-indev+pinned-20261023' > "$out/share/nzportable/nzp/version.txt"
+    echo '2.0.0-indev+20261224144452' > "$out/share/nzportable/nzp/version.txt"
     cp ${engineSource}/LICENSE "$out/share/doc/nzportable/ENGINE-LICENSE"
     cp ${gameSource}/LICENSE "$out/share/doc/nzportable/GAME-CODE-LICENSE"
     cp ${assetsSource}/LICENSE.md "$out/share/doc/nzportable/ASSETS-LICENSE.md"
-    cat > "$out/bin/nzportable" <<SCRIPT
-    #!${pkgs.runtimeShell}
-    set -eu
-    nzp_data="\''${XDG_DATA_HOME:-\$HOME/.local/share}/nzportable"
-    mkdir -p "\$nzp_data/nzp"
-    for asset in "$out/share/nzportable/nzp/"*; do
-      name=\''${asset##*/}
-      if [ "\$name" = config.cfg ]; then
-        [ -e "\$nzp_data/nzp/\$name" ] || cp --no-preserve=mode "\$asset" "\$nzp_data/nzp/\$name"
-      elif [ ! -e "\$nzp_data/nzp/\$name" ] || [ -L "\$nzp_data/nzp/\$name" ]; then
-        ln -sfn "\$asset" "\$nzp_data/nzp/\$name"
-      fi
-    done
-    exec ${engine}/bin/nzportable-engine -basedir "\$nzp_data" "\$@"
-    SCRIPT
-    chmod +x "$out/bin/nzportable"
+    makeWrapper ${pkgs.python3}/bin/python3 "$out/bin/nzportable" \
+      --add-flags "-I ${./launch.py} $out/share/nzportable ${engine}/bin/nzportable-engine"
     runHook postInstall
   '';
   passthru = { inherit engine gameCode assetsSource; };

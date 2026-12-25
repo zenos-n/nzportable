@@ -1,25 +1,25 @@
 {
   "upstream": "https://github.com/nzp-team/nzportable/releases/download/nightly/nzportable-linux64.zip",
-  "retrieved": "2026-10-23",
-  "archiveSha256": "6b07a8622e400d01d13e42ee0f9f28ceaded86860601759a0c6c89ed295bcfea",
-  "assetsSource": "f59187789f3d83f0502ac61dbc8bf7105daa4ff0",
+  "retrieved": "2026-12-25",
+  "archiveSha256": "28e472726413f55e7d6bf4bb482a7930ae0eccd2d3123de598ed33a8c893bafb",
+  "assetsSource": "2a0160faa37b9e5cf538128a7dba8a81621f4ec6",
   "license": "CC-BY-SA-4.0",
   "files": [
     {
       "file": "4all.bsp",
-      "sha256": "b272802a0355969590a95f3d7c015e8ea54772b350cbd7a1519e55dfb6b67e8c"
+      "sha256": "9035961987fe1c5e806d7a74f361d66b0c6bc02fd9b48d2c3599abbb5ad3a588"
     },
     {
       "file": "4all.nsz",
-      "sha256": "7e5bc68fdbff9929f04805261d34220bd0fe25a0f35a33cd30c64b9ce250d75d"
+      "sha256": "f4892d0501f7e671c17b1d9e1d15d28790fea8605ee6868792abda483148ba9d"
     },
     {
       "file": "b1oodv3.bsp",
-      "sha256": "c7aa571241e4c2c8b8c1037b88eb90155fd1de6b82dd8eac465cc21f6275487c"
+      "sha256": "31bd5eef80e2d6c01d8f894f02b8a789f697b0c8d3c6428258e2797223d42b9f"
     },
     {
       "file": "b1oodv4.bsp",
-      "sha256": "5e60ab512bf15337e3e5d155cf2267984bc38b78e5f7a0cf20060eb4c46896f8"
+      "sha256": "a769b6a52afba23ddae52426c938374464a3a5abdbea7a50343490731d01cdb6"
     },
     {
       "file": "b1oodv4.nsz",
@@ -27,11 +27,11 @@
     },
     {
       "file": "boxxer.bsp",
-      "sha256": "6426d854e51f08bde9d322ff5a514c388d5851941bb22b9ba5ab6e61bb26366f"
+      "sha256": "ed1e41721c069d869e6b410647cfcdb89f9d8fd2ad419ea9073a96b9668b23a3"
     },
     {
       "file": "bunker-defense.bsp",
-      "sha256": "af3ce6e2e1c5fa2288641bcf0b9c2faa598a4567309365192f63740768be69fa"
+      "sha256": "c8dc1282829473a9845863d93fce1390ccaf16dd5fd35519ad783283fb832e6b"
     },
     {
       "file": "bunker-defense.nsz",
@@ -39,7 +39,7 @@
     },
     {
       "file": "christmas_special.bsp",
-      "sha256": "b282e28e919a2ab3cbcd701fa536e882293b1a541249e506b64c826868b4035e"
+      "sha256": "93a1dbd3bf1ab867e7b633ca30c5ad618b23f18df42ff0efda29fa388e859523"
     },
     {
       "file": "christmas_special.nsz",
@@ -47,7 +47,7 @@
     },
     {
       "file": "dung3on.bsp",
-      "sha256": "46884518f9e95bdb1d35a2aeb2e5280d4f74eed58f36231e868aed4a3644c38b"
+      "sha256": "2922dc6d7b2d6861707ef07857ec092e54dc75f3e0498c8f321f8fbad9712038"
     },
     {
       "file": "dung3on.nsz",
@@ -55,7 +55,7 @@
     },
     {
       "file": "fegefeuer.bsp",
-      "sha256": "331e6936ecfdd7164c2996513d7cc4aa9b1894a6e1e5075ed8f273534ae66a67"
+      "sha256": "ce7bf694e5a1360729c480654bff961a93d58e64c504aae99ef110c5ccb6c3b9"
     },
     {
       "file": "fegefeuer.nsz",
@@ -63,15 +63,23 @@
     },
     {
       "file": "hangar.bsp",
-      "sha256": "4a3ef64a545dd2858a25ab332c02a167fed638d9b5644d87b7da37e7f5e9c083"
+      "sha256": "ff398075b09bdf403683951f43d7460695a05075cacc414b1566b5981280c1f7"
     },
     {
       "file": "hangar.nsz",
-      "sha256": "7faae1b3ce09d649f7608355445d5a23b6be65cde299a91914614db471f15b90"
+      "sha256": "80a08290f5a22c29d7647872fdcc19615b9765189b4e51322e5817f1ae06ef58"
+    },
+    {
+      "file": "lexi_facility.bsp",
+      "sha256": "feec74938627edf5ab0e02b49dabcfa43367f1eb3cbcd99ff38fdc4d37387980"
+    },
+    {
+      "file": "lexi_facility.nsz",
+      "sha256": "0c9f1e25b04f045538e1d00c1613d8a4596ce125d6c876d2b5fe4b664646774b"
     },
     {
       "file": "lexi_house.bsp",
-      "sha256": "e38cb043dc46963eea4c22a295f293039b39f1d07a57bab2a9ecfb91ec53b185"
+      "sha256": "279f4ef2301a71472efc6632eca65d696f4afa253dea5f727dddeb5159c36a1f"
     },
     {
       "file": "lexi_house.nsz",
@@ -79,27 +87,27 @@
     },
     {
       "file": "lexi_overlook.bsp",
-      "sha256": "336a7dedf759256b57ccac07f77933fa488ef4a4fed0f51ba62f23f0ea9ee82a"
+      "sha256": "8a49f206462e813ff5e9b17279e6a6896c9357056c69b8d325b7534280d62406"
     },
     {
       "file": "lexi_temple.bsp",
-      "sha256": "05c94658478072141fd68d6a69d9f4999192d3198ebd80683f6cb5c0d269485a"
+      "sha256": "f0171aca0aa630b04859526c005b96d423700cc74457bef88bcc87ad184475bc"
     },
     {
       "file": "loop.bsp",
-      "sha256": "aec401c56d9f8eb47cad1627ec0f44327f888da9ac3539caa64e0e5b28784fdf"
+      "sha256": "c999347e8f69fd4a4fc00c0a01b125852891f4fd86e6db4d34dae9e1e9f2a4f6"
     },
     {
       "file": "ndu.bsp",
-      "sha256": "2eef82c069ff56445ef33d5a385ad28c3125aedb87315fd609b726c930de772a"
+      "sha256": "941b008de351325dead8bd19e93b10a6f607401c4bbcdc81b2c85e5904a8a774"
     },
     {
       "file": "nzp_warehouse.bsp",
-      "sha256": "932adf90e42084c364bdfb523ebb160a4f525aae42bc1a76f1700ca9f192f930"
+      "sha256": "c7bc3cf44d1ad5c2beff7a17499a30e48de8cc951d29260748865258e981dad7"
     },
     {
       "file": "nzp_warehouse2.bsp",
-      "sha256": "25b7874de38b4e5235180de1c9138aee45a94e0a3ff4cb4dd92ad5c4a14e1b24"
+      "sha256": "ff744f8419a083452317645a26c106eabcbd819286d2f6fccd3b46b3b953c10d"
     },
     {
       "file": "nzp_warehouse2.nsz",
@@ -107,7 +115,7 @@
     },
     {
       "file": "nzp_xmas2.bsp",
-      "sha256": "3802d74088c837a2cb6bbee2407a1435e2c7dc042e0d566f0fc1cef2f64d8d35"
+      "sha256": "d55f12f0a8e0bdd80a8a61a1b51a8be6fa32fa015831e8c3e5e1e2543acac231"
     },
     {
       "file": "nzp_xmas2.nsz",
@@ -115,11 +123,11 @@
     },
     {
       "file": "wahnsinn.bsp",
-      "sha256": "3dfdf91844aa947e753e5b3394e23a74534fa5050a7d913ebcfd76f97b1c5a21"
+      "sha256": "82e7c75fdae4aede6f5791368eb9943c713fdaf7e319c824cb238bd9322685dd"
     },
     {
       "file": "weapon_test.bsp",
-      "sha256": "e1705d7f979be3d5b357c3c64fd2f5da0b4910f9f96aa92000204c4c4854f308"
+      "sha256": "3e5c895e3738b0bdb9a71f8a2f0e2756ec9e497d46256ec87b3bad94dd3016f7"
     }
   ]
 }

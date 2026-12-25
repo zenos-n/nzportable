@@ -26,8 +26,9 @@ BlueHanger
 768.0 208.0 208.0
 120.0 208.0 16.0
 1216.0 800.0 208.0
-1
+2
 anythingpac
+Hanger2
 1alley
 2
 AlleyZom
@@ -53,9 +54,10 @@ DumpZom
 -48.0 592.0 16.0
 120.0 800.0 208.0
 -384.0 192.0 16.0
-120.0 592.0 304.0
-1
+112.0 592.0 304.0
+2
 Dumpster
+Hanger2
 safehouse
 5
 CrateZom1
